@@ -1,0 +1,7 @@
+/venv/
+.env
+rag-reader.code-workspace
+/__pycache__/
+/vectorstore/
+/documents/
+docs/
